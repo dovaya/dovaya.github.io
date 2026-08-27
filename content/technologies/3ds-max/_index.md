@@ -9,6 +9,8 @@ params:
 
 [Autodesk 3ds Max](https://www.autodesk.com/products/3ds-max/overview) is a 3D modelling and animation software.
 
-I use 3ds Max 2018, which is not available for download anymore. The reason why I use this version is because it is the last version that is supported by the [Nif Plugin for 3ds Max 2015-2018](https://www.nexusmods.com/skyrimspecialedition/mods/10015) that I need to edit and export NIF meshes.
+I used 3ds Max 2018, which is not available for download anymore. The reason why I used this version is because it is the last version that is supported by the [Nif Plugin for 3ds Max 2015-2018](https://www.nexusmods.com/skyrimspecialedition/mods/10015) that I needed to edit and export NIF meshes.
 
-I exclusively use 3ds Max to skin meshes to skeletons, using its native scripting language. All of the actual designing and modelling is done in [Blender](/technologies/blender).
+I exclusively used 3ds Max to skin meshes to skeletons, using its native scripting language. All of the actual designing and modelling has always been done in [Blender](/technologies/blender).
+
+I don' use 3ds Max anymore -- I retired it from my mod-making pipeline in 2025, and it was replaced by [PyNifly](/technologies/pynifly).
