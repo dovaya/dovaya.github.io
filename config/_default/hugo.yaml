@@ -4,7 +4,7 @@ locale: "en-US"
 direction: ltr
 label: English
 title: "Dovaya"
-copyright: dovaya. All rights reserved.
+copyright: Dovaya. All rights reserved.
 
 caches:
   images:
@@ -56,11 +56,11 @@ params:
         url: "https://www.youtube.com/@dovaya"
         svg: youtube-svgrepo-com
         position: 3
-      discord: 
-        title: Discord
-        url: "https://discord.com/users/873689321851461712"
-        svg: discord-svgrepo-com
-        position: 4
+      # discord: 
+      #   title: Discord
+      #   url: "https://discord.com/users/873689321851461712"
+      #   svg: discord-svgrepo-com
+      #   position: 4
       reddit: 
         title: Reddit
         url: https://www.reddit.com/user/dovaya/
