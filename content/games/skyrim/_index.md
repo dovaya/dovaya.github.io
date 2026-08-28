@@ -3,7 +3,7 @@ title: Skyrim
 linkTitle: Skyrim
 summary: "Single-player fantasy RPG created by the American game studio [Bethesda Game Studios](https://bethesda.net/en/dashboard)."
 description: "Games: Skyrim | Single-player fantasy RPG created by the American game studio Bethesda Game Studios."
-weight: 5
+weight: 6
 params:
     svg: games_skyrim_color
 ---

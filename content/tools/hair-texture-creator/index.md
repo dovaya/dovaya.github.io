@@ -5,11 +5,12 @@ summary: "[GIMP](/technologies/gimp) Python plugins that facilitate and automati
 description: "Tools: Hair Texture Creator | GIMP Python scripts to automatise hair texture creation."
 weight: 2
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 status:
 - Finished
 technologies:

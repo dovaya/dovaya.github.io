@@ -4,11 +4,12 @@ summary: "Female leather armour mesh replacer. Symmetrical, either with or witho
 description: "Mods: Symmetrical Leather Armour | Female leather armour mesh replacer. Symmetrical, either with or without extruded pauldrons. Compatible with everything, including texture replacers. No ESP file."
 weight: 80
 games:
-  - Skyrim
-  - Skyrim SE
-  - Skyrim AE
-  - Enderal
-  - Enderal SE
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:

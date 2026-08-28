@@ -5,8 +5,9 @@ summary: "Survival mechanics for Enderal."
 description: "Mods: Endralean Needs - Survival Mode for Enderal | Survival mechanics for Enderal."
 weight: 50
 games:
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
 languages:
 - English
 - German

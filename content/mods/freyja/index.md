@@ -5,11 +5,12 @@ summary: "Complete overhaul of the female head appearance. Improved meshes, bett
 description: "Mods: Freyja - Female Head Mesh Overhaul | Complete overhaul of the female head appearance. Improved meshes, better animations, more beautiful CharGen morphs and less extreme race morphs."
 weight: 10
 games:
-  - Skyrim SE
-  - Skyrim AE
-  - Skyrim
-  - Enderal SE
-  - Enderal
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
   - Any Language
 technologies:
@@ -254,7 +255,7 @@ Additionally, there are a few notable changes to the races:
 - **Vampires look more normal** - no emaciated faces, but long fangs
 - **Bretons look more elvish** - they now have pointed ear tips
 
-### [Enderal](/games/enderal) | [Enderal SE](/games/enderal-se)
+### [Enderal](/games/enderal) | [Enderal SE Steam](/games/enderal-se) | [Enderal SE ModPub](/games/enderal-se-modpub)
 
 - **Starlings and Aeterna (elves) look more normal** - no weird eyebrows, pointy chins and emaciated faces
 
@@ -292,5 +293,5 @@ _**Freyja**_ is available on [NexusMods](https://next.nexusmods.com/profile/dova
 
 - [Freyja (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/50272)
 - [Freyja (Skyrim)](https://www.nexusmods.com/skyrim/mods/107821)
-- [Freyja (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/252)
+- [Freyja (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/252)
 - [Freyja (Enderal)](https://www.nexusmods.com/enderal/mods/289)

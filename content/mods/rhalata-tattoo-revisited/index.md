@@ -5,8 +5,9 @@ summary: "Adds the Rhalâta tattoo as a tattoo option to the character creation 
 description: "Mods: Rhalâta Tattoo Revisited | Adds the Rhalâta tattoo as a tattoo option to the character creation menu, making it available to the PC. Allows the Rhalâta NPCs to use the standard face textures."
 weight: 70
 games:
-  - Enderal
-  - Enderal SE
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
 languages:
   - Any Language
 technologies:
@@ -74,5 +75,5 @@ For installation instructions, check the "Installation" section of the specific 
 
 _**Rhalâta Tattoo Revisited**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
-- [Rhalâta Tattoo Revisited (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/252)
+- [Rhalâta Tattoo Revisited (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/252)
 - [Rhalâta Tattoo Revisited (Enderal)](https://www.nexusmods.com/enderal/mods/289)

@@ -5,11 +5,12 @@ summary: "Replaces all male and female vanilla hairstyles with realistic and lor
 description: "Mods: Comely Coiffures - Vanilla-Style Hair Overhaul | Replaces all male and female vanilla hairstyles with realistic and lore-friendly KS Hairdos and Apachii Sky Hair hairstyles. All non-beast races are covered."
 weight: 40
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:
@@ -65,7 +66,7 @@ _**Comely Coiffures**_ doesn't alter any NPC records and is therefore highly com
 
 Since it was often difficult to find a replacer that looked like the vanilla hairstyle, I based the replacement choice less on similarity, but more on the general aesthetic and on which NPCs would be using the hairstyle.
 
-### [Enderal](/games/enderal) | [Enderal SE](/games/enderal-se)
+### [Enderal](/games/enderal) | [Enderal SE Steam](/games/enderal-se) | [Enderal SE ModPub](/games/enderal-se-modpub)
 
 For example, the *HairMaleElder1* replacer doesn't match the original's appearance perfectly (see the images), but since the most prominent figure that uses that hairstyle is Tealor Aranteal, the powerful and driven leader of the Holy Order, I opted for a serious-looking and well-groomed hairstyle as a replacement.
 
@@ -398,5 +399,5 @@ _**Comely Coiffures**_ is available on [NexusMods](https://next.nexusmods.com/pr
 
 - [Comely Coiffures (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/67582)
 - [Comely Coiffures (Skyrim)](https://www.nexusmods.com/skyrim/mods/112195)
-- [Comely Coiffures (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/424)
+- [Comely Coiffures (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/424)
 - [Comely Coiffures (Enderal)](https://www.nexusmods.com/enderal/mods/299)

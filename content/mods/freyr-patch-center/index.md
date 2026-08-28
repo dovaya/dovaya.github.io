@@ -5,11 +5,12 @@ summary: "A collection of patches for [Freyr - Male Head Mesh Overhaul](/mods/fr
 description: "Mods: Freyr - Male Head Mesh Overhaul - Patch Center | A collection of patches for for Freyr - Male Head Mesh Overhaul."
 weight: 25
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:
@@ -68,5 +69,5 @@ _**Freyr - Patch Center**_ is available on [NexusMods](https://next.nexusmods.co
 
 - [Freyr - Patch Center (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/67800)
 - [Freyr - Patch Center (Skyrim)](https://www.nexusmods.com/skyrim/mods/112543)
-- [Freyr - Patch Center (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/432)
+- [Freyr - Patch Center (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/432)
 - [Freyr - Patch Center (Enderal)](https://www.nexusmods.com/enderal/mods/302)

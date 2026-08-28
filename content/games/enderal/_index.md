@@ -3,16 +3,18 @@ title: Enderal
 linkTitle: Enderal
 summary: "Single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net)."
 description: "Games: Enderal | Single-player fantasy RPG created by the German game studio SureAI."
-weight: 2
+weight: 3
 params:
   svg: games_enderal_color
 ---
 
 [Enderal: Forgotten Stories](https://sureai.net/games/enderal/) (abbreviated to **Enderal**) is a single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net). The base game was released in 2016 under the name "Enderal: The Shards of Order" (German: "Enderal: Die Trümmer der Ordnung"), and the DLC "Enderal: Forgotten Stories" followed in 2019. The game is set in its own universe, using [Skyrim](/games/skyrim)'s engine.
 
-**Note**: This is the original 32-Bit version of the game, and I would recommend that you opt for the 64-Bit version [Enderal SE](/games/enderal-se) instead, as it is more stable and suitable for modern day hardware.
+### Notes
 
-**Note**: To any German native speakers, **I highly recommend to play the game in German**. It is a master class in character and dialogue writing, and the voice actors are incredible. (I am sure that the English version is excellent as well, but I have only played the German one, since I am a German native speaker myself.)
+This is the original 32-Bit version of the game, and **I recommend that you opt for the 64-Bit version [Enderal SE ModPub](/games/enderal-se-modpub) instead**, as it is more stable and suitable for modern day hardware.
+
+To any German native speakers, **I highly recommend to play the game in German**. It is a master class in character and dialogue writing, and the voice actors are incredible. (I am sure that the English version is excellent as well, but I have only played the German one, since I am a German native speaker myself.)
 
 ## About Enderal 
 

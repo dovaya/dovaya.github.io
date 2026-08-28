@@ -5,11 +5,12 @@ summary: "A collection of patches for [Freyja - Female Head Mesh Overhaul](/mods
 description: "Mods: Freyja - Female Head Mesh Overhaul - Patch Center | A collection of patches for for Freyja - Female Head Mesh Overhaul."
 weight: 15
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:
@@ -68,5 +69,5 @@ _**Freyja - Patch Center**_ is available on [NexusMods](https://next.nexusmods.c
 
 - [Freyja - Patch Center (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/50271)
 - [Freyja - Patch Center (Skyrim)](https://www.nexusmods.com/skyrim/mods/107828)
-- [Freyja - Patch Center (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/253)
+- [Freyja - Patch Center (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/253)
 - [Freyja - Patch Center (Enderal)](https://www.nexusmods.com/enderal/mods/290)

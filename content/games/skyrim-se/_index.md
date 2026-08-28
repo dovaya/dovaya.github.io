@@ -3,7 +3,7 @@ title: Skyrim SE
 linkTitle: Skyrim SE
 summary: "64-Bit port of [Skyrim](/games/skyrim), a single-player fantasy RPG created by the American game studio [Bethesda Game Studios](https://bethesda.net/en/dashboard)."
 description: "Games: Skyrim AE | 64-Bit port of Skyrim, a single-player fantasy RPG created by the American game studio Bethesda Game Studios."
-weight: 3
+weight: 5
 params:
     svg: games_skyrim_color
 ---

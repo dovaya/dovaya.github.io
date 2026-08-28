@@ -1,22 +1,26 @@
 ---
-title: Enderal SE
-linkTitle: Enderal SE
-summary: "64-Bit port of [Enderal](/games/enderal), a single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net)."
-description: "Games: Enderal SE | 64-Bit port of Enderal, a single-player fantasy RPG created by the German game studio SureAI."
-weight: 1
+title: Enderal SE Steam
+linkTitle: Enderal SE Steam
+summary: "The [Steam](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/) version of the 64-Bit port of [Enderal](/games/enderal), a single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net)."
+description: "Games: Enderal SE Steam | The Steam version of the 64-Bit port of Enderal, a single-player fantasy RPG created by the German game studio SureAI."
+weight: 2
 params:
     svg: games_enderal_color
 ---
 
-[Enderal: Forgotten Stories (Special Edition)](https://mod.pub/enderal-se/38-enderal-se) (abbreviated to **Enderal SE**) is the 64-Bit port of [Enderal](/games/enderal), a single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net). The port was created by and is maintained by [Eddoursul](https://mod.pub/enderal-se/@Eddoursul). 
+[Enderal: Forgotten Stories (Special Edition)](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/) (abbreviated to **Enderal SE**) is the 64-Bit port of [Enderal](/games/enderal), a single-player fantasy RPG created by the German game studio [SureAI](https://sureai.net). The port was created by and is maintained by [Eddoursul](https://mod.pub/enderal-se/@Eddoursul). 
 
 The base game of [Enderal](/games/enderal) was released in 2016 under the name "Enderal: The Shards of Order" (German: "Enderal: Die Trümmer der Ordnung"), and the DLC "Enderal: Forgotten Stories" followed in 2019. The game is set in its own universe, using [Skyrim](/games/skyrim)'s engine.
 
-**Note**: To any German native speakers, **I highly recommend to play the game in German**. It is a master class in character and dialogue writing, and the voice actors are incredible. (I am sure that the English version is excellent as well, but I have only played the German one, since I am a German native speaker myself.)
+### Notes
+
+This is the [Steam](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/) version of the game, based on [Skyrim SE](/games/skyrim-se) version 1.5.97. It was released in 2019 and received its final patch in 2022. This version is not actively maintained anymore, and **I recommend you switch to [Enderal SE ModPub](/games/enderal-se-modpub)**.
+
+To any German native speakers, **I highly recommend to play the game in German**. It is a master class in character and dialogue writing, and the voice actors are incredible. (I am sure that the English version is excellent as well, but I have only played the German one, since I am a German native speaker myself.)
 
 ## About Enderal SE
 
-**(From the [Official Enderal SE Download Page](https://mod.pub/enderal-se/38-enderal-se))**
+**(From the [Official Enderal SE Steam Page](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/))**
 
 Enderal: Forgotten Stories is a total conversion for TES V: Skyrim: a game modification that is set in its own world with its own landscape, lore and story. It offers an immersive open world, all for the player to explore, overhauled skill systems and gameplay mechanics and a dark, psychological storyline with believable characters.
 

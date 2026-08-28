@@ -5,11 +5,12 @@ summary: "Complete overhaul of the male head appearance. Improved meshes, better
 description: "Mods: Freyr - Male Head Mesh Overhaul | Complete overhaul of the male head appearance. Improved meshes, better animations, more beautiful CharGen morphs and less extreme race morphs."
 weight: 20
 games:
-  - Skyrim
-  - Skyrim SE
-  - Skyrim AE
-  - Enderal
-  - Enderal SE
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
   - Any Language
 technologies:
@@ -152,7 +153,7 @@ Additionally, there are a few notable changes to the races:
 - **Vampires look more normal** - no emaciated faces, but long fangs
 - **Bretons look more elvish** - they now have pointed ear tips
 
-### [Enderal](/games/enderal) | [Enderal SE](/games/enderal-se)
+### [Enderal](/games/enderal) | [Enderal SE Steam](/games/enderal-se) | [Enderal SE ModPub](/games/enderal-se-modpub)
 
 - **Starlings and Aeterna (elves) look more normal** - no weird eyebrows, pointy chins and emaciated faces
 
@@ -202,5 +203,5 @@ _**Freyr**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovay
 
 - [Freyr (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/67543)
 - [Freyr (Skyrim)](https://www.nexusmods.com/skyrim/mods/112542)
-- [Freyr (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/431)
+- [Freyr (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/431)
 - [Freyr (Enderal)](https://www.nexusmods.com/enderal/mods/301)

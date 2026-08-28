@@ -5,11 +5,12 @@ summary: "Retextures for [KS Hairdos](https://www.nexusmods.com/skyrimspecialedi
 description: "Mods: Salt and Wind - KS Hairdos - Update | Retextures for KS Hairdos hairstyles that aren't covered by other Salt and Wind mods. Supports the latest KS Hairdos version (1.9)."
 weight: 100
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:
@@ -173,4 +174,4 @@ _**Salt and Wind - KS Hairdos - Update**_  is available on [NexusMods](https://n
 - [Salt and Wind - KS Hairdos - Update (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/64707)
 - [Salt and Wind - KS Hairdos - Update (Skyrim)](https://www.nexusmods.com/skyrim/mods/111191)
 
-They are compatible with [Enderal SE](/games/enderal-se) and [Enderal](/games/enderal) respectively.
+They are compatible with [Enderal SE ModPub](/games/enderal-se-modpub), [Enderal SE Steam](/games/enderal-se-steam) and [Enderal](/games/enderal) respectively.

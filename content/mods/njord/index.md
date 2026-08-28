@@ -5,11 +5,12 @@ summary: "Complete overhaul of the children's head appearance. New and improved 
 description: "Mods: Njord - Children's Head Mesh Overhaul | Complete overhaul of the children's head appearance. New and improved meshes for both sexes, better animations, new CharGen morph options and different race morphs for all non-beast races."
 weight: 30
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:

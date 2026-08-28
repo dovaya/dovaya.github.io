@@ -5,8 +5,9 @@ summary: "Fixes various issues with head parts, head mesh generation and NPC hea
 description: "Mods: Head Mesh Fixes | Fixes various issues with head parts, head mesh generation and NPC head meshes."
 weight: 110
 games:
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
 languages:
 - English
 - German
@@ -91,5 +92,5 @@ Use whichever mod manager you prefer or install manually. Keep this mod high in 
 
 _**Head Mesh Fixes**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
-- [Head Mesh Fixes (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/329)
+- [Head Mesh Fixes (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/329)
 - [Head Mesh Fixes (Enderal)](https://www.nexusmods.com/enderal/mods/292)

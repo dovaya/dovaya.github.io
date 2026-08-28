@@ -5,11 +5,12 @@ summary: "[Blender](/technologies/blender) plugins used for editing head meshes 
 description: "Tools: Head Mesh Designer | Blender plugins used for editing head meshes and morphs. Covers male, female, and children characters' meshes."
 weight: 1
 games:
-- Skyrim
-- Skyrim SE
-- Skyrim AE
+- Enderal SE ModPub
+- Enderal SE Steam
 - Enderal
-- Enderal SE
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 status:
 - In Development
 technologies:

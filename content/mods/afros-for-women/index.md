@@ -5,11 +5,12 @@ summary: "Adds two afro hairstyles for women to the game.."
 description: "Mods: Afros For Women | Adds two afro hairstyles for women to the game."
 weight: 55
 games:
-  - Skyrim
-  - Skyrim SE
-  - Skyrim AE
-  - Enderal
-  - Enderal SE
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
+- Skyrim AE
+- Skyrim SE
+- Skyrim
 languages:
 - Any Language
 technologies:
@@ -74,5 +75,5 @@ _**Afros For Women**_ is available on [NexusMods](https://next.nexusmods.com/pro
 
 - [Afros For Women (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/168270)
 - [Afros For Women (Skyrim)](https://www.nexusmods.com/skyrim/mods/120860)
-- [Afros For Women (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/1006)
+- [Afros For Women (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/1006)
 - [Afros For Women (Enderal)](https://www.nexusmods.com/enderal/mods/329)

@@ -5,8 +5,9 @@ summary: "Replaces all NPC FaceTints with new, high-quality ones, complete with 
 description: "Mods. High Quality FaceTints | Replaces all NPC FaceTints with new, high-quality ones, complete with compression and mipmaps. Optionally with or without make-up, face discolouration and dirt."
 weight: 90
 games:
-  - Enderal
-  - Enderal SE
+- Enderal SE ModPub
+- Enderal SE Steam
+- Enderal
 languages:
   - Any Language
 technologies:
@@ -106,5 +107,5 @@ I recommend that you install [Head Mesh Fixes](/mods/head-mesh-fixes) and [Rhal√
 
 _**High Quality FaceTints**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
-- [High Quality FaceTints (Enderal SE)](https://www.nexusmods.com/enderalspecialedition/mods/418)
+- [High Quality FaceTints (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/418)
 - [High Quality FaceTints (Enderal)](https://www.nexusmods.com/enderal/mods/300)
