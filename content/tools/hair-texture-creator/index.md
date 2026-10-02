@@ -65,4 +65,4 @@ For usage instructions, check the "Usage" section on the [GitHub Page](https://g
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Hair Texture Creator**_ is open-source and available on [GitHub](https://github.com/dovaya/hair-texture-creator).
+**_Hair Texture Creator_** is open-source and available on [GitHub](https://github.com/dovaya/hair-texture-creator).

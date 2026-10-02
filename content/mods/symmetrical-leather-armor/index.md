@@ -27,7 +27,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Symmetrical Leather Armour**_ replaces the female leather armour mesh with a new one that has symmetrical pauldrons, either with or without extruded parts.
+**_Symmetrical Leather Armour_** replaces the female leather armour mesh with a new one that has symmetrical pauldrons, either with or without extruded parts.
 
 {{< figure
   src="/images/feature.webp"
@@ -82,7 +82,7 @@ I use the textures from the Oldrim mod "aMidianBorn Book of Silence".
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Symmetrical Leather Armour**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Symmetrical Leather Armour_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Symmetrical Leather Armour (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/20793)
 - [Symmetrical Leather Armour (Skyrim)](https://www.nexusmods.com/skyrim/mods/94289)

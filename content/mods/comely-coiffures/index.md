@@ -30,7 +30,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Comely Coiffures**_ is a hair replacer that replaces the male and female low-poly vanilla hairstyles with realistic and lore-friendly [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) hairstyles. The goal of this mod is to give the hair a more polished and modern-game look whilst staying close to the vanilla aesthetic. Hairstyles that look good (like both male and female shaved heads and the male dreadlocks) are unchanged.
+**_Comely Coiffures_** is a hair replacer that replaces the male and female low-poly vanilla hairstyles with realistic and lore-friendly [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) hairstyles. The goal of this mod is to give the hair a more polished and modern-game look whilst staying close to the vanilla aesthetic. Hairstyles that look good (like both male and female shaved heads and the male dreadlocks) are unchanged.
 
 ### {{< text-with-icon "tv-svgrepo-com" "Showcase" >}}
 
@@ -60,9 +60,9 @@ _**Comely Coiffures**_ is a hair replacer that replaces the male and female low-
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Comely Coiffures**_ is a hair replacer. It alters all the hairstyle records (HDPT records) to point to suitable hairstyles from [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) (or it leaves them unchanged if the vanilla hairstyles look fine). Since it directly links to the hair meshes and not to the records in the ESP/ESM files of these mods, it has no ESP/ESM dependencies, and it is therefore possible to not use [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) themselves. (For people who don't want to install 600+ new hairstyles.)
+**_Comely Coiffures_** is a hair replacer. It alters all the hairstyle records (HDPT records) to point to suitable hairstyles from [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) (or it leaves them unchanged if the vanilla hairstyles look fine). Since it directly links to the hair meshes and not to the records in the ESP/ESM files of these mods, it has no ESP/ESM dependencies, and it is therefore possible to not use [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) and [Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) themselves. (For people who don't want to install 600+ new hairstyles.)
 
-_**Comely Coiffures**_ doesn't alter any NPC records and is therefore highly compatible.
+**_Comely Coiffures_** doesn't alter any NPC records and is therefore highly compatible.
 
 Since it was often difficult to find a replacer that looked like the vanilla hairstyle, I based the replacement choice less on similarity, but more on the general aesthetic and on which NPCs would be using the hairstyle.
 
@@ -381,7 +381,7 @@ Format: EDID: MODL - Model FileName
 **Compatible** with any mod except other hair replacers.
 
 **Note**: Any mod that adds new NPCs and/or alters the appearance of existing ones needs to have the FaceGenData of its NPCs re-exported.
-To do this, load up your mods, Head Mesh Fixes and _**Comely Coiffures**_ in the [Creation Kit](/technologies/creation-kit), and export the FaceGenData for all adult characters of your mods. (More detailed info on how to do that are here or here.)
+To do this, load up your mods, Head Mesh Fixes and **_Comely Coiffures_** in the [Creation Kit](/technologies/creation-kit), and export the FaceGenData for all adult characters of your mods. (More detailed info on how to do that are here or here.)
 
 For further information about the compatibility of specific mods, check the "Compatibility" section of the specific game version on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods).
 
@@ -395,7 +395,7 @@ For installation instructions, check the "Installation" section of the specific 
 - [apachii](https://next.nexusmods.com/profile/apachii), for[Apachii Sky Hair SSE](https://www.nexusmods.com/skyrimspecialedition/mods/2014)/[Apachii Sky Hair](https://www.nexusmods.com/skyrim/mods/10168) 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Comely Coiffures**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Comely Coiffures_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Comely Coiffures (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/67582)
 - [Comely Coiffures (Skyrim)](https://www.nexusmods.com/skyrim/mods/112195)

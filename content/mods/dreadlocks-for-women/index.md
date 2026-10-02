@@ -25,7 +25,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Dreadlocks For Women**_ adds dreadlocks as a hair option for women to the game.
+**_Dreadlocks For Women_** adds dreadlocks as a hair option for women to the game.
 
 {{< figure
 src="/images/feature.png"
@@ -36,7 +36,7 @@ caption="Front"
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Dreadlocks For Women**_ includes a new hair option with a female-specific dreadlocks mesh that is based off the male base game model. It uses the same textures as the male version.
+**_Dreadlocks For Women_** includes a new hair option with a female-specific dreadlocks mesh that is based off the male base game model. It uses the same textures as the male version.
 
 You can choose whether the dreadlocks should be accessible to all human women or only to Redguards.
 
@@ -68,7 +68,7 @@ Use your favourite mod manager or install manually.
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Dreadlocks For Women**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Dreadlocks For Women_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Dreadlocks For Women (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/61881)
 - [Dreadlocks For Women (Skyrim)](https://www.nexusmods.com/skyrim/mods/110570)

@@ -17,7 +17,7 @@ My biggest personal mod project to date is my head mesh overhaul series, consist
 
 As of June 2025, I am officially back to modding, and I am very excited about continuing my work and diving into new projects.
 
-### Workflow
+## Workflow
 
 I am a self-taught modeller in Blender, and I use various other tools in my mod creation pipeline. Establishing a good and efficient mod creation workflow is one of the most challenging things about modding. The tools and programs that I use for my mods can be found in the [Technologies](/technologies). My workflow resources, tools and Blender plugins can be found in the [Tools](/tools).
 

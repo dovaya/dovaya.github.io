@@ -27,7 +27,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Salt and Wind - KS Hairdos - Update**_ provides Salt and Wind retextures for [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) hairstyles that aren't covered by the [most up-to-date Salt and Wind mod](https://www.nexusmods.com/skyrimspecialedition/mods/44975). It covers the current KS Hairdos version 1.9.
+**_Salt and Wind - KS Hairdos - Update_** provides Salt and Wind retextures for [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) hairstyles that aren't covered by the [most up-to-date Salt and Wind mod](https://www.nexusmods.com/skyrimspecialedition/mods/44975). It covers the current KS Hairdos version 1.9.
 
 {{< figure
   src="/images/feature.webp"
@@ -38,7 +38,7 @@ _**Salt and Wind - KS Hairdos - Update**_ provides Salt and Wind retextures for 
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Salt and Wind - KS Hairdos - Update**_ provides Salt and Wind retextures for [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) hairstyles that aren't covered by the [most up-to-date Salt and Wind mod](https://www.nexusmods.com/skyrimspecialedition/mods/44975).
+**_Salt and Wind - KS Hairdos - Update_** provides Salt and Wind retextures for [KS Hairdos SSE](https://www.nexusmods.com/skyrimspecialedition/mods/6817)/[KS Hairdos - Renewal](https://www.nexusmods.com/skyrim/mods/68311) hairstyles that aren't covered by the [most up-to-date Salt and Wind mod](https://www.nexusmods.com/skyrimspecialedition/mods/44975).
 
 It is meant to be installed alongside said mod so that all KS Hairdo's hairstyles have a rough retexture. The base texture used for these retextures is the one found in [Vanilla Hair - Salt and Wind](https://www.nexusmods.com/skyrimspecialedition/mods/45147?tab=files). It is an edited version of the original Salt and Wind base texture. Check said mod and [KS Hairdos 1.7 Salt and Wind](https://www.nexusmods.com/skyrimspecialedition/mods/44975) for details.
 
@@ -169,7 +169,7 @@ For installation instructions, check the "Installation" section of the specific 
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Salt and Wind - KS Hairdos - Update**_  is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Salt and Wind - KS Hairdos - Update_**  is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Salt and Wind - KS Hairdos - Update (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/64707)
 - [Salt and Wind - KS Hairdos - Update (Skyrim)](https://www.nexusmods.com/skyrim/mods/111191)

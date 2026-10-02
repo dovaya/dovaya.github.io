@@ -23,7 +23,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**High Quality FaceTints**_ replaces all NPC FaceTints with high-quality ones, optionally with or without make-up, face discolouration and dirt. All textures are 1024x1024px and use mipmaps. They are compressed using BC1 compression.
+**_High Quality FaceTints_** replaces all NPC FaceTints with high-quality ones, optionally with or without make-up, face discolouration and dirt. All textures are 1024x1024px and use mipmaps. They are compressed using BC1 compression.
 
 ### {{< text-with-icon "link-svgrepo-com" "Related projects"  >}}
 
@@ -105,7 +105,7 @@ I recommend that you install [Head Mesh Fixes](/mods/head-mesh-fixes) and [Rhal√
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**High Quality FaceTints**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_High Quality FaceTints_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [High Quality FaceTints (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/418)
 - [High Quality FaceTints (Enderal)](https://www.nexusmods.com/enderal/mods/300)

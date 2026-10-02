@@ -28,7 +28,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Afros For Women**_ adds two afro hairstyles for women to the game.
+**_Afros For Women_** adds two afro hairstyles for women to the game.
 
 {{< figure
 src="/images/feature.png"
@@ -39,7 +39,7 @@ caption="Showcase"
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Afros For Women**_ includes two new afro hair options for women, analoguous to the vanilla afro hair options for men. The meshes were hand-crafted by me, and they use base game textures (the same ones used by the male meshes).
+**_Afros For Women_** includes two new afro hair options for women, analoguous to the vanilla afro hair options for men. The meshes were hand-crafted by me, and they use base game textures (the same ones used by the male meshes).
 
 You can choose whether the afros should be accessible to all human women or only to Redguards.
 
@@ -71,7 +71,7 @@ Use your favourite mod manager or install manually.
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Afros For Women**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Afros For Women_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Afros For Women (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/168270)
 - [Afros For Women (Skyrim)](https://www.nexusmods.com/skyrim/mods/120860)

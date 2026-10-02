@@ -30,7 +30,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Freyr**_ offers a complete overhaul of the male head appearance. It provides a new, more aesthetically pleasing head mesh, new eye meshes, new mouth meshes (human and orc), new race morphs, new CharGen morphs (customisation options like noses, eyes, lips, sliders etc.) and new, more expressive animations. All non-beast races are covered.
+**_Freyr_** offers a complete overhaul of the male head appearance. It provides a new, more aesthetically pleasing head mesh, new eye meshes, new mouth meshes (human and orc), new race morphs, new CharGen morphs (customisation options like noses, eyes, lips, sliders etc.) and new, more expressive animations. All non-beast races are covered.
 
 The new meshes result in more beautiful male player characters and NPCs, with some of the most notable changes being:
 
@@ -66,7 +66,7 @@ Note that this mod requires [Comely Coiffures](/mods/comely-coiffures) to work p
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Freyr**_ is a file replacer. It replaces the NIF and TRI files that serve as building blocks for the male head appearance (FaceGenData). These files determine how each race, CharGen option (customisation options like noses, eyes, lips, sliders etc.) and animation looks. Since every character is built and animated using these blocks, _**Freyr**_ ultimately affects the appearance of every NPC and the player character.
+**_Freyr_** is a file replacer. It replaces the NIF and TRI files that serve as building blocks for the male head appearance (FaceGenData). These files determine how each race, CharGen option (customisation options like noses, eyes, lips, sliders etc.) and animation looks. Since every character is built and animated using these blocks, **_Freyr_** ultimately affects the appearance of every NPC and the player character.
 
 All these files have been redone from scratch by me. I took great care to create aesthetically pleasing appearances and animations that look beautiful and lively but still somewhat realistic.
 
@@ -86,7 +86,7 @@ All these files have been redone from scratch by me. I took great care to create
 
 ## {{< text-with-icon "zap-svgrepo-com" "Compatibility"  >}}
 
-_**Freyr**_ is "just" a file replacer, which makes it compatible with any mod that doesn't replace the same files.
+**_Freyr_** is "just" a file replacer, which makes it compatible with any mod that doesn't replace the same files.
 This means that it is compatible with (basically) everything, including but not limited to:
 
 - body texture replacers (skins, make-up, eyes ...)
@@ -98,7 +98,7 @@ This means that it is compatible with (basically) everything, including but not 
 
 Furthermore, it is safe to install/uninstall whenever you wish.
 
-**Important**: If one of your mods adds new NPCs and/or alters the appearance of existing ones, you will have to export the FaceGenData with _**Freyr**_ (and [Comely Coiffures](/mods/comely-coiffures)) enabled. Otherwise, you might get grey faces and/or weird speaking animations. For more detailed instructions, check the "Installation" section.
+**Important**: If one of your mods adds new NPCs and/or alters the appearance of existing ones, you will have to export the FaceGenData with **_Freyr_** (and [Comely Coiffures](/mods/comely-coiffures)) enabled. Otherwise, you might get grey faces and/or weird speaking animations. For more detailed instructions, check the "Installation" section.
 
 For further information about the compatibility of specific mods, check the "Compatibility" article of the specific game version on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods).
 
@@ -111,9 +111,9 @@ For installation instructions, check the "Installation" article of the specific 
 For game specific questions, check the "FAQ" article of the specific game version on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods).
 
 {{< spoiler title="Should I use your mod or the High Poly Head mod?" type="markdown" >}}
-High Poly Head and _**Freyr**_ do different things. High Poly Head provides a higher poly version (meaning a more detailed version with more vertices) of the original Skyrim head mesh. This means that while the new head mesh is smoother and allows for finer tinkering in (e.g. in the RaceMenu mod), it still uses the ugly vanilla head mesh as a base, and therefore it still suffers from the weird proportions and plain ugly shapes of that mesh. (This is no attack on the author of that mod, she/he did great work.)
+High Poly Head and **_Freyr_** do different things. High Poly Head provides a higher poly version (meaning a more detailed version with more vertices) of the original Skyrim head mesh. This means that while the new head mesh is smoother and allows for finer tinkering in (e.g. in the RaceMenu mod), it still uses the ugly vanilla head mesh as a base, and therefore it still suffers from the weird proportions and plain ugly shapes of that mesh. (This is no attack on the author of that mod, she/he did great work.)
 
-_**Freyr**_ takes a different approach. Its male head mesh does not rely on the original one. It was created from scratch by me, and therefore, it has none of the original vanilla ugliness. Furthermore, I provide new race morphs, CharGen morphs and animation morphs, resulting in more beautiful faces for all male characters and more expressive animations.
+**_Freyr_** takes a different approach. Its male head mesh does not rely on the original one. It was created from scratch by me, and therefore, it has none of the original vanilla ugliness. Furthermore, I provide new race morphs, CharGen morphs and animation morphs, resulting in more beautiful faces for all male characters and more expressive animations.
 
 So, in short:
 
@@ -124,7 +124,7 @@ Use High Poly Head if:
 - you are very attached to High Poly overhauls of vanilla NPCs
 - you want a more detailed version of the vanilla mesh
 
-Use _**Freyr**_ if:
+Use **_Freyr_** if:
 
 - you want better looking male characters and NPCs out of the box
 - you do not want to be dependent on NPC Overhauls that "fix" the ugly head meshes of NPCs
@@ -142,7 +142,7 @@ Short answer: Yes.
 
 Longer answer: Depends on your definition of lore-friendliness. Since the races (mostly) maintain their race characteristics, the customisation options are somewhat similar to the original ones, the animations fit and the characters still look like men, I would say yes.
 
-However, there are a few things to note: With _**Freyr**_, the men look more handsome. Their jaws are more squared, their eyes are bigger and set lower, their faces have more pleasing proportions, and their appearance overall is more idealised. Also, they look more similar to each other, since I took a more conservative (and more sensible) approach to the sliders and customisation options. (No more NPCs with mouths down on their chins and eyes up in their hairline, no more weird-looking eyes, noses and lips.)
+However, there are a few things to note: With **_Freyr_**, the men look more handsome. Their jaws are more squared, their eyes are bigger and set lower, their faces have more pleasing proportions, and their appearance overall is more idealised. Also, they look more similar to each other, since I took a more conservative (and more sensible) approach to the sliders and customisation options. (No more NPCs with mouths down on their chins and eyes up in their hairline, no more weird-looking eyes, noses and lips.)
 
 Additionally, there are a few notable changes to the races:
 
@@ -157,7 +157,7 @@ Additionally, there are a few notable changes to the races:
 
 - **Starlings and Aeterna (elves) look more normal** - no weird eyebrows, pointy chins and emaciated faces
 
-See the images for comparisons with the original faces and decide for yourself if _**Freyr**_ is lore-friendly enough for you.
+See the images for comparisons with the original faces and decide for yourself if **_Freyr_** is lore-friendly enough for you.
 
 {{< /spoiler >}}
 
@@ -176,20 +176,20 @@ The main goal of this mod IS to make the men prettier. I don't want to look at u
 {{< spoiler title="What is the difference between your mod and other NPC overhauls?" type="markdown" >}}
 Regular NPC overhauls change an NPC's appearance by adjusting sliders and choosing different eye/nose/lips options for them. Furthermore, sculpting the exported FaceGenData of each individual NPCs seems to be another, more detailed approach.
 
-_**Freyr**_ is not a NPC overhaul per se, since it doesn't alter any NPCs directly. It replaces the NIF and TRI files that act as building blocks for the male NPCs' head mesh (FaceGenData). This leads to their appearance being altered when their FaceGen data is exported with _**Freyr**_ activated.
+**_Freyr_** is not a NPC overhaul per se, since it doesn't alter any NPCs directly. It replaces the NIF and TRI files that act as building blocks for the male NPCs' head mesh (FaceGenData). This leads to their appearance being altered when their FaceGen data is exported with **_Freyr_** activated.
 
-The comparison pictures in the images tab do show the same characters with the same customisation options (nose, lips, ...), only first with the original NIF and TRI files (left side) used to build the head mesh (FaceGenData), and second with _**Freyr**_'s NIF and TRI files (right side) used to build the head mesh. The difference lies in the construction parts, not in the customisations. This is also why _**Freyr**_ does not come with an ESP file - no NPC record has been altered.
+The comparison pictures in the images tab do show the same characters with the same customisation options (nose, lips, ...), only first with the original NIF and TRI files (left side) used to build the head mesh (FaceGenData), and second with **_Freyr_**'s NIF and TRI files (right side) used to build the head mesh. The difference lies in the construction parts, not in the customisations. This is also why **_Freyr_** does not come with an ESP file - no NPC record has been altered.
 
-In addition to that, since _**Freyr**_ changes the underlying building blocks of the male head appearance, the player character as well as any other male character/NPC created by any mod is affected by _**Freyr**_ and benefits from its visual improvements. It is therefore possible to instantly beautify any male character from any mod with one click in the CK.
+In addition to that, since **_Freyr_** changes the underlying building blocks of the male head appearance, the player character as well as any other male character/NPC created by any mod is affected by **_Freyr_** and benefits from its visual improvements. It is therefore possible to instantly beautify any male character from any mod with one click in the CK.
 
-TL;DR: _**Freyr**_ changes the building blocks for male character's head appearance (FaceGenData), not the male characters themselves. It therefore affects any and all male characters (base game and modded).
+TL;DR: **_Freyr_** changes the building blocks for male character's head appearance (FaceGenData), not the male characters themselves. It therefore affects any and all male characters (base game and modded).
 {{< /spoiler >}}
 
 {{< spoiler title="Why is it necessary to use a hair replacer with this? I want to use vanilla hair!" type="markdown" >}}
 
 Trust me, the decision to not account for compatibility with vanilla hair was one I didn't make lightly. I tried to make them work together, but at some point, I had to accept that my artistic freedom would be limited if I stuck to the proportions of the vanilla hairstyles. These hairstyles are designed for a head shape that doesn't suit my artistic vision, so I ultimately decided to disregard compatibility and follow my vision. (I created compatible versions for some hairstyles though, namely the shaved head ones. So any NPC/PC with a shaved head will look completely fine.)
 
-That being said, you can still use _**Freyr**_ without my hair replacer. The game will run fine, the only issue is that some (not all!) vanilla hairstyles will clip with the NPC and player head meshes. If you can live with this, feel free to not use the hair replacer and stick to vanilla. It's up to you.
+That being said, you can still use **_Freyr_** without my hair replacer. The game will run fine, the only issue is that some (not all!) vanilla hairstyles will clip with the NPC and player head meshes. If you can live with this, feel free to not use the hair replacer and stick to vanilla. It's up to you.
 
 {{< /spoiler >}}
 
@@ -199,7 +199,7 @@ That being said, you can still use _**Freyr**_ without my hair replacer. The gam
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Freyr**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Freyr_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Freyr (Skyrim SE/AE)](https://www.nexusmods.com/skyrimspecialedition/mods/67543)
 - [Freyr (Skyrim)](https://www.nexusmods.com/skyrim/mods/112542)

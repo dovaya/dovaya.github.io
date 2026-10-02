@@ -31,7 +31,7 @@ params:
 
 ## {{< text-with-icon "compass-svgrepo-com" "Introduction" >}}
 
-_**Head Mesh Fixes**_ fixes several issues with head parts, head mesh generation and NPC head meshes. This leads to both fixed visuals in the game as well as correct FaceGenData exporting from the [Creation Kit](/technologies/creation-kit).
+**_Head Mesh Fixes_** fixes several issues with head parts, head mesh generation and NPC head meshes. This leads to both fixed visuals in the game as well as correct FaceGenData exporting from the [Creation Kit](/technologies/creation-kit).
 
 **Note for non-English/non-German players**: Use the English version. It works. Some (minor) NPCs will have an English name due to the ESP file being in English. If you would like to submit a translation, contact me.
 
@@ -44,7 +44,7 @@ _**Head Mesh Fixes**_ fixes several issues with head parts, head mesh generation
 
 ## {{< text-with-icon "list-svgrepo-com" "Features"  >}}
 
-_**Head Mesh Fixes**_ fixes several issues with head parts, head mesh generation and NPC head meshes. This leads to both fixed visuals in the game as well as correct FaceGenData exporting from the [Creation Kit](/technologies/creation-kit).
+**_Head Mesh Fixes_** fixes several issues with head parts, head mesh generation and NPC head meshes. This leads to both fixed visuals in the game as well as correct FaceGenData exporting from the [Creation Kit](/technologies/creation-kit).
 
 **Included fixes:**
 
@@ -78,7 +78,7 @@ The fixes of the following mods have been incorporated for the female, male and 
 
 ## {{< text-with-icon "zap-svgrepo-com" "Compatibility"  >}}
 
-Compatible with [Enderal - Bug Fixes](https://www.nexusmods.com/enderal/mods/176). (Load _**Head Mesh Fixes**_ AFTER and let it overwrite everything.)
+Compatible with [Enderal - Bug Fixes](https://www.nexusmods.com/enderal/mods/176). (Load **_Head Mesh Fixes_** AFTER and let it overwrite everything.)
 
 Any mod that alters the same records (mainly NPC records) will conflict. However, the changes are minimal, so conflicts shouldn't give you much of an issue. If you're unsure, check the mods in [xEdit](/technologies/xedit).
 
@@ -90,7 +90,7 @@ Use whichever mod manager you prefer or install manually. Keep this mod high in 
 
 ## {{< text-with-icon "download-svgrepo-com" "Downloads"  >}}
 
-_**Head Mesh Fixes**_ is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
+**_Head Mesh Fixes_** is available on [NexusMods](https://next.nexusmods.com/profile/dovaya/mods) for the following games:
 
 - [Head Mesh Fixes (Enderal SE ModPub/Steam)](https://www.nexusmods.com/enderalspecialedition/mods/329)
 - [Head Mesh Fixes (Enderal)](https://www.nexusmods.com/enderal/mods/292)
